@@ -1,0 +1,176 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: red;
+    overflow: hidden;
+}
+
+.gameover{
+    position: relative;
+    top: 63px;
+    font-size: 53px ;
+    text-align: center;
+    visibility: hidden;
+}
+
+#scorecount {
+    position: fixed;       
+    top: 20px;             
+    left: 20px;            
+    
+    font-family: 'Press Start 2P', monospace; 
+    font-size: 24px;
+    color: #fff;
+    text-shadow: 
+        0 0 8px #0ff, 
+        0 0 16px #0ff, 
+        0 0 32px #0ff; 
+
+    background: rgba(0, 0, 0, 0.5); 
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: 2px solid #0ff; 
+}
+
+#restartBtn {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'Press Start 2P', monospace;
+    font-size: 20px;
+    padding: 12px 24px;
+    background: rgba(0, 0, 0, 0.7);
+    border: 2px solid #f00;
+    color: #fff;
+    text-shadow: 
+        0 0 8px #f00, 
+        0 0 16px #f00;
+    border-radius: 10px;
+    cursor: pointer;
+    visibility: hidden; 
+    z-index: 1000;
+}
+
+
+#Howtoplay{
+
+    position: fixed;       
+    top: 20px;             
+    left: 900px;            
+    
+    font-family: 'Press Start 2P', monospace; 
+    font-size: 14px;
+    color: #fff;
+    text-shadow: 
+        0 0 8px #0ff, 
+        0 0 16px #0ff, 
+        0 0 32px #0ff; 
+
+    background: rgba(0, 0, 0, 0.5); 
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: 2px solid #0ff; 
+
+}
+
+
+
+.gamecontainer{
+    background-image: url(background.gif);
+    background-repeat: no-repeat;
+    background-size: 100vw 100vh;
+    width: 100%;
+    height: 100vh;
+}
+
+.black-road {
+    background-image: url(black.jpg);
+    background-repeat: no-repeat;
+    background-size: cover; 
+    width: 100%;
+    height: 30vh;
+
+    position: fixed;  
+    bottom: 0;        
+    left: 0;
+}
+
+
+.police{
+    width: 150px;
+    height: 150px;
+    background-image: url(catcher.gif);
+    background-size: cover;
+    position: absolute;
+    bottom: 150px;
+
+}
+
+.dino{
+    background-image: url(runner.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    bottom: 150px;
+    left: 20vw;
+    
+}
+
+.obstacle{
+    width: 110px;
+    height: 110px;
+    background-image: url(obstacle.png);
+    background-size: cover;
+    position: absolute;
+    bottom: 172px;
+    left: 74vw;
+}
+
+.animatedino{
+    animation: dino 0.6s linear;
+}
+
+@keyframes dino{
+
+    0%{
+        bottom: 150px;
+    }
+    25%{
+        bottom: 236px;
+    }
+    50%{
+        bottom: 322px;
+    }
+    75%{
+        bottom: 236px;
+    }
+    100%{
+        bottom: 150px;
+        
+    }
+
+}
+
+.obstacleani{
+
+    animation: obstacleani 3s linear infinite;
+
+}
+
+@keyframes obstacleani{
+
+    0%{
+        left: 100vw;
+
+    }
+    100%{
+        left: -10vw;
+    }
+
+}
